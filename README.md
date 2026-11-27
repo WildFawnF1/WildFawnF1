@@ -6,6 +6,14 @@ Actualmente curso **1º de GS ASIR** *(Administración de Sistemas Informáticos
 
 ---
 
+## 💼 Experiencia y proyectos destacados
+
+### 🔧 Técnico en tienda de reparaciones — [Tech Solution Malta](https://techsolutionmalta.com/) *(3 meses)*
+* Diagnóstico y reparación de equipos informáticos.
+* **Proyecto web:** Desarrollo desde cero de la página oficial [techsolutionmalta.com](https://techsolutionmalta.com/) en colaboración con 2 compañeros.
+
+---
+
 ## 📚 Módulos y tecnologías (1º ASIR)
 
 | Módulo | Enfoque actual | Herramientas y tecnologías |
